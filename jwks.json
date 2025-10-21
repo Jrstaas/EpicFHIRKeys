@@ -1,0 +1,10 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "n": "...base64url modulus...",
+      "e": "AQAB",
+      "kid": "my-key-id"
+    }
+  ]
+}
